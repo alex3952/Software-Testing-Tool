@@ -22,8 +22,8 @@ against a web application, so that any change that breaks an existing feature is
 ## Installation
 
 ```bash
-git clone https://github.com/<your-user>/playwright-regression-demo.git
-cd playwright-regression-demo
+git clone https://github.com/alex3952/Software-Testing-Tool
+cd Software-Testing-Tool
 npm install
 npx playwright install --with-deps
 ```
