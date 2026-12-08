@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Shop</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; color: #222; }
+    h1 { margin-bottom: 4px; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin: 12px 0; }
+    .product { display: flex; justify-content: space-between; align-items: center; }
+    button { padding: 8px 14px; border: 0; border-radius: 6px; background: #2b59c3; color: #fff; cursor: pointer; }
+    input { display: block; width: 100%; padding: 8px; margin: 6px 0 12px; box-sizing: border-box; }
+    .error { color: #b00020; }
+    .hidden { display: none; }
+    #cart-summary { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Mini Shop</h1>
+  <p>A tiny web store used to demo regression testing with Playwright.</p>
+
+  <section id="login-section" class="card">
+    <h2>Log in</h2>
+    <label for="username">Username</label>
+    <input id="username" type="text" autocomplete="off">
+    <label for="password">Password</label>
+    <input id="password" type="password">
+    <button id="login-button">Log in</button>
+    <p id="login-error" class="error" role="alert"></p>
+  </section>
+
+  <section id="shop-section" class="hidden">
+    <p id="welcome"></p>
+    <h2>Products</h2>
+    <div id="products"></div>
+    <div class="card">
+      <h2>Cart</h2>
+      <p>Items: <span id="cart-count">0</span></p>
+      <p id="cart-summary">Total: $<span id="cart-total">0</span></p>
+      <button id="clear-cart">Clear cart</button>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

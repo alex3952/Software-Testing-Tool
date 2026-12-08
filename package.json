@@ -1,0 +1,17 @@
+{
+  "name": "playwright-regression-demo",
+  "version": "1.0.0",
+  "description": "Automated regression testing of a web UI with Playwright",
+  "scripts": {
+    "start": "node server.js",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --project=chromium --headed",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen http://localhost:3000"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
